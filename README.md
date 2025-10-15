@@ -1,0 +1,1 @@
+# Optymalizacja_globalna_laby
